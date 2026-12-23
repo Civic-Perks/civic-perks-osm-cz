@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.98,"west":16.79,"north":49.99,"east":16.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6482140297",49.98716,16.79005,"Speed radar with camera","highway/speed_camera"],["node/8669657425",49.98997,16.79107,"","amenity/post_box"]]}

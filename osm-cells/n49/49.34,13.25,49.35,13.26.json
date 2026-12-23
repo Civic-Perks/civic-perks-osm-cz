@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.34,"west":13.25,"north":49.35,"east":13.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3974841092",49.34759,13.2595,"Týnec, točna","highway/bus_stop"],["way/394484487",49.34957,13.25852,"ČOV","man_made/wastewater_plant"]]}

@@ -4,8 +4,9 @@ The named places and the cities of **Czech Republic** (CZ), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 224,108 places in 21 part(s) of this repository
-- 58,658 cities, towns, villages and hamlets in 5 file(s) under `cities/`
+- 928,449 places in 74 part(s) of this repository
+- 58,699 cities, towns, villages and hamlets in 5 file(s) under `cities/`
+- 88,922 transport stops and 5,034 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **13 cities**, **525 towns** and 58,120 smaller settlements, 58,658 rows in all:
+The cities and towns this repository names — **13 cities**, **525 towns** and 58,161 smaller settlements, 58,699 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -168,7 +169,7 @@ The cities and towns this repository names — **13 cities**, **525 towns** and 
 | Janské Lázně | town | 50.6306 | 15.7807 |
 | Jaroměř | town | 50.3555 | 15.9189 |
 | Jaroměřice nad Rokytnou | town | 49.0943 | 15.8933 |
-| Javorník | town | 50.3923 | 17.0052 |
+| Javorník | town | 50.3908 | 17.0018 |
 | Jemnice | town | 49.0192 | 15.5699 |
 | Jesenice | town | 49.9688 | 14.5158 |
 | Jeseník | town | 50.2296 | 17.2046 |

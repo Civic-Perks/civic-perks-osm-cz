@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.28,"west":13.99,"north":49.29,"east":14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/824983748",49.28165,13.99789,"","amenity/place_of_worship"],["node/4938226049",49.28202,13.99683,"","historic/wayside_cross"]]}

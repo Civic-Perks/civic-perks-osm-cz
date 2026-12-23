@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.42,"west":15.42,"north":50.43,"east":15.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5420769651",50.42152,15.42672,"","amenity/post_box"],["node/8452571301",50.42156,15.42673,"Řeheč","highway/bus_stop"]]}

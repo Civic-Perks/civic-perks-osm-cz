@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.05,"west":15.23,"north":50.06,"east":15.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1325494573",50.05364,15.23117,"Černý most","public_transport/station"],["way/835048670",50.05369,15.23165,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.05,"west":13.61,"north":50.06,"east":13.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12304430472",50.05683,13.61999,"","public_transport/stop_position"],["node/7837761455",50.05684,13.61992,"Zavidov","highway/bus_stop"]]}

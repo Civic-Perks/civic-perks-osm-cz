@@ -1,0 +1,128 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "CZ",
+  "name": "Czech Republic"
+ },
+ "at": "2026-12-23T21:44:34Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 88922,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7015,
+   "bytes": 899812,
+   "south": 48.5792,
+   "north": 49.0594
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 7146,
+   "bytes": 899819,
+   "south": 49.0593,
+   "north": 49.2136
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 7662,
+   "bytes": 899767,
+   "south": 49.2135,
+   "north": 49.395
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 8547,
+   "bytes": 899742,
+   "south": 49.3949,
+   "north": 49.5965
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 7842,
+   "bytes": 899796,
+   "south": 49.5964,
+   "north": 49.7467
+  },
+  {
+   "file": "transport/stops/part-0006.json",
+   "count": 7229,
+   "bytes": 899732,
+   "south": 49.7466,
+   "north": 49.8594
+  },
+  {
+   "file": "transport/stops/part-0007.json",
+   "count": 7856,
+   "bytes": 899790,
+   "south": 49.8593,
+   "north": 50.0253
+  },
+  {
+   "file": "transport/stops/part-0008.json",
+   "count": 7359,
+   "bytes": 899736,
+   "south": 50.0253,
+   "north": 50.1005
+  },
+  {
+   "file": "transport/stops/part-0009.json",
+   "count": 7674,
+   "bytes": 899789,
+   "south": 50.1004,
+   "north": 50.2338
+  },
+  {
+   "file": "transport/stops/part-0010.json",
+   "count": 8396,
+   "bytes": 899796,
+   "south": 50.2337,
+   "north": 50.4868
+  },
+  {
+   "file": "transport/stops/part-0011.json",
+   "count": 7495,
+   "bytes": 899915,
+   "south": 50.4868,
+   "north": 50.6823
+  },
+  {
+   "file": "transport/stops/part-0012.json",
+   "count": 4701,
+   "bytes": 602107,
+   "south": 50.6822,
+   "north": 51.0602
+  }
+ ],
+ "bytes": 10499801,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 5034,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1603,
+    "bytes": 899933
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 1342,
+    "bytes": 899752
+   },
+   {
+    "file": "transport/routes/part-0003.json",
+    "count": 1734,
+    "bytes": 900075
+   },
+   {
+    "file": "transport/routes/part-0004.json",
+    "count": 355,
+    "bytes": 242768
+   }
+  ],
+  "bytes": 2942528,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

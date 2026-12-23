@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.41,"west":18.07,"north":49.42,"east":18.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/605573702",49.41976,18.07538,"FARMA ZPZ","landuse/farmyard"],["node/11883144516",49.41994,18.07563,"","amenity/vending_machine"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.97,"west":15.19,"north":50.98,"east":15.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4613961390",50.97576,15.19686,"","amenity/drinking_water"],["way/1281391086",50.97585,15.19479,"vodojem","man_made/water_works"]]}

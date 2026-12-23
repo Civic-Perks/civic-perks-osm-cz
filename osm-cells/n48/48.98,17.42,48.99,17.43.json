@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.98,"west":17.42,"north":48.99,"east":17.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12853878231",48.98476,17.42443,"","amenity/bicycle_parking"],["node/10142950750",48.98905,17.42086,"","historic/wayside_cross"]]}

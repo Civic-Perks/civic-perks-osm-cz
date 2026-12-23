@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.76,"west":17.84,"north":49.77,"east":17.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13993008830",49.76868,17.84763,"","amenity/fire_station"],["node/13639561225",49.76937,17.84795,"","man_made/water_tower"]]}

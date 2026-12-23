@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.78,"west":17.18,"north":49.79,"east":17.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8415383848",49.78243,17.18984,"","amenity/post_box"],["node/10821045261",49.78266,17.1897,"Újezd, Haukovice, Jednota","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.93,"west":16.21,"north":49.94,"east":16.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2425733664",49.93479,16.21734,"","amenity/drinking_water"],["way/1518750012",49.93964,16.21738,"","man_made/wastewater_plant"]]}

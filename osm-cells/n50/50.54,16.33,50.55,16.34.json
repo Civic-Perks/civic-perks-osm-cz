@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.54,"west":16.33,"north":50.55,"east":16.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13992981649",50.54591,16.33263,"","amenity/fire_station"],["way/29213854",50.54752,16.33945,"textilka","landuse/industrial"]]}

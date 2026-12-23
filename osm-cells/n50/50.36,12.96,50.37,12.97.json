@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.36,"west":12.96,"north":50.37,"east":12.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7385441476",50.36811,12.96004,"KV059","highway/emergency_access_point"],["node/5238732649",50.36975,12.96947,"","amenity/drinking_water"]]}

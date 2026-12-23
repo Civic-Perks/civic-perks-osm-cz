@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.03,"west":12.3,"north":50.04,"east":12.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2352184626",50.03298,12.30657,"","amenity/parking"],["node/9188066159",50.03355,12.30026,"Schottenhof","highway/bus_stop"]]}
